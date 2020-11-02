@@ -37,17 +37,19 @@
 * Content : application/json
 
 `{
-  "id": "<id>",
-  "address": "<matricule>",
-  "alias": "<prenom nom>",
-  "agency": "<agency>",
+  "id": "id",
+  "address": "0688700",
+  "alias": "username",
+  "agency": "agency",
   "icon": "user",
   "color": "Black",
   "pluginconf": {
-     "Pushsafer": {
+    "Pushsafer": {
       "enable": true,
-      "deviceid": "<device-id>"
-    },
+      "priority": "0",
+      "device": "deviceid",
+      "sound": "5"
+    }
   },
   "ignore": 0
 }
