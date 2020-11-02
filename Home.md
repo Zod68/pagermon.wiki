@@ -1,5 +1,5 @@
 ## New API features:
-# Add user:
+### Add user:
 Method : POST
 URL : https://dev.jdecale.fr/api/capcodes/new
 Headers : apiKey : <APIKEY>
