@@ -1,15 +1,15 @@
-## New API features:
+## API calls:
 ### Add user:
 * Method : POST
 * URL : https://dev.jdecale.fr/api/capcodes/new
-* Headers : apiKey : <APIKEY>
+* Headers : apiKey
 * Content : application/json
 
 `{
   "id": "new",
   "address": "<matricule>",
-  "alias": "<Prenom NOM>",
-  "agency": "<Agency>",
+  "alias": "<prenom nom>",
+  "agency": "<agency>",
   "icon": "user",
   "color": "Black",
   "pluginconf": {
@@ -23,3 +23,8 @@
 }
 `
 
+### List users:
+* Method : GET
+* URL : https://dev.jdecale.fr/api/capcodes
+* Headers : apiKey
+* Content : application/json
