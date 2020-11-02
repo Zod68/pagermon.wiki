@@ -4,6 +4,7 @@
 * URL : https://dev.jdecale.fr/api/capcodes/new
 * Headers : apiKey
 * Content : application/json
+
 `{
   "id": "new",
   "address": "<matricule>",
@@ -32,6 +33,7 @@
 * URL : https://dev.jdecale.fr/api/capcodes/id
 * Headers : apiKey
 * Content : application/json
+
 `{
   "id": "<id>",
   "address": "<matricule>",
